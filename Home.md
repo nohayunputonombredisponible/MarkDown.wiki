@@ -2,7 +2,7 @@
 
 La lista de las clases de world of warcraft
 
-![](https://commons.wikimedia.org/wiki/File:WoW_icon.svg)
+![](https://img.depor.com/files/article_main/uploads/2018/05/08/5af23810842bf.jpeg)
 
-[page1](Page_1)
-[page2](Page_2)
+[Primera Parte](Page_1)
+[Segunda Parte](Page_2)
