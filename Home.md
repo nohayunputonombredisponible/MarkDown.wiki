@@ -1,4 +1,4 @@
 Welcome to the MarkDown wiki!
 
-[page1](Page 1)
-[page2](Page 2)
+[page1](Page_1)
+[page2](Page_2)
